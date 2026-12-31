@@ -92,7 +92,7 @@ A total of 103,024 bookings were recorded, with 63,967 successful bookings. Succ
 
 This page helps understand overall booking performance and daily booking trends.
 
-![Overall Analysis](Dashboard_Screenshots/02_Overall_Analysis.png)
+![Overall Analysis](Dashboard_Screenshots/1.Overall_Analysis.png)
 
 ### Page 2: Vehicle Type Analysis
 
@@ -122,7 +122,7 @@ Analyzes the performance of different vehicle categories.
 
 This page helps compare vehicle categories based on booking value and distance travelled.
 
-![Vehicle Type Analysis](Dashboard_Screenshots/03_Vehicle_Type_Analysis.png)
+![Vehicle Type Analysis](Dashboard_Screenshots/2.Vehicle_Type_Analysis.png)
 
 ### Page 3: Revenue Analysis
 
@@ -143,7 +143,7 @@ Focuses on revenue distribution and customer booking contributions.
 
 This page helps understand payment preferences and identify valuable customers.
 
-![Revenue Analysis](Dashboard_Screenshots/04_Revenue_Analysis.png)
+![Revenue Analysis](Dashboard_Screenshots/3.Revenue_Analysis.png)
 
 ### Page 4: Cancellation Analysis
 
@@ -167,7 +167,7 @@ Analyzes booking cancellations and their major reasons.
 
 This page helps identify potential reasons for unsuccessful bookings and opportunities to improve service reliability.
 
-![Cancellation Analysis](Dashboard_Screenshots/05_Cancellation_Analysis.png)
+![Cancellation Analysis](Dashboard_Screenshots/4.Cancellation_Analysis.png)
 
 ### Page 5: Ratings Analysis
 
@@ -185,7 +185,7 @@ Evaluates customer satisfaction and driver performance across vehicle categories
 
 This page helps monitor service quality and understand customer and driver satisfaction.
 
-![Ratings Analysis](Dashboard_Screenshots/06_Ratings_Analysis.png)
+![Ratings Analysis](Dashboard_Screenshots/5.Ratings_Analysis.png)
 
 ## 7. Key Business Insights
 
